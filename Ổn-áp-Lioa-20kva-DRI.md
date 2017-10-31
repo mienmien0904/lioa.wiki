@@ -21,7 +21,7 @@ Kiểu dáng	Kiểu dáng (kích thước, trọng lượng) thay đổi không 
 Công suất: với công suất 20kva, phạm vi sử dụng trong gia đình là rất hợp lý. Bởi tổng công suất tiêu thụ điện năng trong 1 gia đình không quá lớn. Với ổn áp này,hệ thống điện trong gia đình bạn được chạy ổn định nhất, các thiết bị sử dụng điện trong gia đình được đảm bảo nguồn điện áp đầu vào không bị tăng giảm đột ngột.<br/>
 ![ổn áp chính hãng](https://bizweb.dktcdn.net/thumb/large/100/199/748/files/danh-gia-ve-on-ap-lioa-20kva-chinh-hang.jpg?v=1501734362245)
 
-Tuổi thọ của [ổn áp](https://lioa.net.vn): thời gian sử dung của ổn áp Lioa 20kva chính hãng sẽ là rất lâu bởi nó đáp ứng cho 1 lượng nhỏ các thiết bị sử dụng điện. đơn giản hơn , vì nó làm việc phù hợp với công suất của nó, vì thế việc bảo quan là rất đơn giản, tuổi thọ sẽ được kéo dài
+Tuổi thọ của của ổn áp tại [https://lioa.net.vn](https://lioa.net.vn): thời gian sử dung của ổn áp Lioa 20kva chính hãng sẽ là rất lâu bởi nó đáp ứng cho 1 lượng nhỏ các thiết bị sử dụng điện. đơn giản hơn , vì nó làm việc phù hợp với công suất của nó, vì thế việc bảo quan là rất đơn giản, tuổi thọ sẽ được kéo dài
 ### Ổn áp Lioa 20KVA được nhiều gia đình sử dụng
 Rất cần thiết dùng Lioa 20KVA cho gia đình.Hiện nay, mạng lưới điện đã được trải rộng khắp toàn quốc phục vụ cuộc sống sinh hoạt của các hộ dân cư.<br/>
 Nhưng không phải ở nơi đâu điện cũng ổn định. Vẫn có nhiều nơi nguồn điện cung cấp thất thường, chập chờn lúc cao lúc thấp.<br/>
